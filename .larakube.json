@@ -59,6 +59,16 @@
             "gitRemote": null,
             "ciPlatform": null,
             "teaLogin": null
+        },
+        "publish": {
+            "excludeFeatures": [],
+            "registry": {
+                "provider": "ghcr",
+                "image": null,
+                "host": null
+            },
+            "resources": [],
+            "replicas": []
         }
     },
     "githubActions": true,
