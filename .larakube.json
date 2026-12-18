@@ -58,13 +58,14 @@
             "proxied": false,
             "gitRemote": null,
             "ciPlatform": null,
-            "teaLogin": null
+            "teaLogin": null,
+            "release": null
         },
         "publish": {
             "excludeFeatures": [],
             "registry": {
                 "provider": "ghcr",
-                "image": null,
+                "image": "luchtech/laravel-rust-test",
                 "host": null
             },
             "resources": [],
